@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Campus 360 | JNCT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-grid"></div>
+
+  <header class="navbar">
+    <a class="brand" href="#home">
+      <div class="brand-mark">JN</div>
+      <div>
+        <strong>Smart Campus <span>360°</span></strong>
+        <small>Jawaharlal Nehru College of Technology</small>
+      </div>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#ai">AI Help</a>
+      <a href="#sensors">Live Campus</a>
+      <a href="#dashboard">Dashboard</a>
+    </nav>
+    <button class="nav-cta" onclick="scrollToSection('ai')">Report Issue</button>
+  </header>
+
+  <main id="home">
+    <section class="hero section">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> UNIFIED CAMPUS OPERATIONS PLATFORM</div>
+        <h1>One Smart Platform.<br><span>One Connected Campus.</span></h1>
+        <p>Smart Campus 360° connects students, faculty, administration, maintenance and campus infrastructure in one intelligent digital ecosystem.</p>
+        <div class="hero-actions">
+          <button class="primary" onclick="scrollToSection('services')">Explore Campus <span>→</span></button>
+          <button class="secondary" onclick="scrollToSection('ai')">AI Complaint Assistant</button>
+        </div>
+        <div class="quick-stats">
+          <div><b id="studentsCount">4,850+</b><small>Students</small></div>
+          <div><b>24/7</b><small>Monitoring</small></div>
+          <div><b>99.9%</b><small>System Uptime</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-1"></div>
+        <div class="orbit orbit-2"></div>
+        <div class="campus-core">
+          <div class="core-icon">✦</div>
+          <strong>SMART<br>CAMPUS</strong>
+          <small>360° CONNECTED</small>
+        </div>
+        <div class="float-card c1">📍 <b>Campus Navigation</b><small>Live wayfinding</small></div>
+        <div class="float-card c2">⚡ <b>Energy Monitor</b><small><span class="live-dot"></span> Live data</small></div>
+        <div class="float-card c3">🛠️ <b>Maintenance</b><small>12 tasks active</small></div>
+        <div class="float-card c4">🤖 <b>AI Engine</b><small>Complaint analysis</small></div>
+      </div>
+    </section>
+
+    <section class="architecture section">
+      <div class="section-heading">
+        <div class="eyebrow">SYSTEM ARCHITECTURE</div>
+        <h2>Smart Campus 360° — <span>5 Connected Layers</span></h2>
+        <p>A scalable architecture that moves from student-facing applications to AI, IoT, backend infrastructure and daily campus operations.</p>
+      </div>
+      <div class="layers">
+        <article class="layer layer-1">
+          <div class="layer-label"><span>01</span><b>USER APPLICATIONS</b></div>
+          <div class="layer-content">
+            <div class="arch-card"><i>📱</i><b>Student Mobile App</b><small>Campus access • Notifications • Services</small></div>
+            <div class="arch-card"><i>🖥️</i><b>Web Dashboard</b><small>Analytics • Reports • User portal</small></div>
+          </div>
+        </article>
+
+        <article class="layer ai-layer" id="ai">
+          <div class="layer-label"><span>02</span><b>AI ENGINE</b></div>
+          <div class="ai-content">
+            <div class="ai-icon">🧠</div>
+            <div><b>AI-Powered Campus Intelligence</b><small>NLP text analysis • Image-based complaint categorization • Auto classification • Sentiment analysis</small></div>
+            <button onclick="openComplaint()">Try AI →</button>
+          </div>
+        </article>
+
+        <article class="layer" id="sensors">
+          <div class="layer-label"><span>03</span><b>IoT SENSORS</b></div>
+          <div class="sensor-grid">
+            <div class="sensor-card"><div class="sensor-icon">🌡️</div><b>Temperature</b><small>HVAC • Environment</small><strong><span class="sensor-value" data-base="24">24</span>°C</strong></div>
+            <div class="sensor-card"><div class="sensor-icon">👥</div><b>Occupancy</b><small>People count • Foot traffic</small><strong><span class="sensor-value" data-base="68">68</span>%</strong></div>
+            <div class="sensor-card"><div class="sensor-icon">⚡</div><b>Energy</b><small>Power • Utility metrics</small><strong><span class="sensor-value" data-base="72">72</span>%</strong></div>
+          </div>
+        </article>
+
+        <article class="layer backend">
+          <div class="layer-label"><span>04</span><b>BACKEND LAYER</b></div>
+          <div class="backend-grid">
+            <div class="backend-card"><b>Node.js / Python</b><small>REST APIs • Microservices • Business logic</small></div>
+            <div class="backend-card"><b>PostgreSQL</b><small>Users • Records • Logs • Structured data</small></div>
+            <div class="backend-card"><b>MQTT Broker</b><small>Real-time IoT communication • Pub/Sub</small></div>
+          </div>
+        </article>
+
+        <article class="layer services-layer" id="services">
+          <div class="layer-label"><span>05</span><b>OPERATIONS & SERVICES</b></div>
+          <div class="service-layout">
+            <div class="management">
+              <h3>Management Interfaces</h3>
+              <div class="management-grid">
+                <div class="manage-card"><i>📊</i><b>Admin Dashboard</b><small>Monitoring • Reports • Analytics</small></div>
+                <div class="manage-card"><i>🛠️</i><b>Maintenance App</b><small>Task assignment • Work orders • Tracking</small></div>
+              </div>
+            </div>
+            <div class="core-services">
+              <h3>Core Services</h3>
+              <div class="service-grid">
+                <button class="service-card" onclick="showToast('Attendance module opened')">📍 <b>Attendance</b><small>QR + Geo-fencing</small></button>
+                <button class="service-card" onclick="scrollToSection('ai')">🎫 <b>Complaint Tracker</b><small>SLA • Status tracking</small></button>
+                <button class="service-card" onclick="showToast('Energy analytics updated')">⚡ <b>Energy Management</b><small>Usage • Cost • Efficiency</small></button>
+                <button class="service-card" onclick="showToast('Navigation is ready')">🧭 <b>Navigation</b><small>Indoor maps • Wayfinding</small></button>
+                <button class="service-card" onclick="showToast('Canteen menu opened')">🍽️ <b>Canteen</b><small>Menu • Orders • Payments</small></button>
+                <button class="service-card" onclick="showToast('Campus emergency contacts loaded')">🚨 <b>Emergency</b><small>Quick help • Alerts</small></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="dashboard section" id="dashboard">
+      <div class="section-heading">
+        <div class="eyebrow">LIVE CAMPUS CONTROL</div>
+        <h2>Campus at a <span>Glance</span></h2>
+      </div>
+      <div class="dash-grid">
+        <div class="dash-card wide">
+          <div class="dash-top"><div><small>ENERGY CONSUMPTION</small><h3>72.4 kW <span>↓ 8.2%</span></h3></div><div class="chart-icon">↗</div></div>
+          <div class="bars" id="bars"></div>
+          <div class="days"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+        </div>
+        <div class="dash-card">
+          <small>CAMPUS OCCUPANCY</small>
+          <div class="ring"><div><b>68%</b><small>ACTIVE</small></div></div>
+          <p class="center">3,298 people currently on campus</p>
+        </div>
+        <div class="dash-card">
+          <small>COMPLAINTS</small>
+          <div class="big-number">24 <span>open</span></div>
+          <div class="progress"><i style="width:76%"></i></div>
+          <p>76% resolved within SLA</p>
+          <button class="link-btn" onclick="openComplaint()">+ New complaint</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="complaint section" id="complaint">
+      <div class="complaint-box">
+        <div>
+          <div class="eyebrow">AI-ASSISTED SUPPORT</div>
+          <h2>Report a problem. <span>Let AI route it.</span></h2>
+          <p>Describe a campus issue and Smart Campus 360° automatically suggests its category, priority and responsible department.</p>
+          <div class="ai-points"><span>✓ Auto categorization</span><span>✓ Priority detection</span><span>✓ Department routing</span></div>
+        </div>
+        <form id="complaintForm">
+          <label>Describe your issue</label>
+          <textarea id="issue" placeholder="Example: The projector in Lab 204 is not working..." required></textarea>
+          <div class="form-row">
+            <select id="location"><option>Engineering Block</option><option>Computer Lab</option><option>Library</option><option>Hostel</option><option>Canteen</option><option>Sports Ground</option></select>
+            <button class="primary" type="submit">Analyze with AI ✨</button>
+          </div>
+          <div id="aiResult" class="ai-result hidden"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div><strong>Smart Campus 360°</strong><span>Jawaharlal Nehru College of Technology</span></div>
+    <p>© 2026 Smart Campus Initiative • Built for a connected, efficient and student-friendly campus.</p>
+  </footer>
+
+  <div id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
